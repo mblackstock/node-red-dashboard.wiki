@@ -10,6 +10,8 @@ Toward addressing this feedback, I’ve started to implement a proof of concept 
 
 ## Proof of concept so far 
 
+(see multi-user-dashboard branch for work on this)
+
 Supports a ‘dashboard token’ containing information about the user: specifically, the username and a list of ‘roles’ which are strings. The idea is that a user management system can generate a signed verifiable token (JWT) in a cookie that contains this information for use by the dashboard.
 
 Configuration settings for the dashboard to redirect to a login page if there is no dashboard token presented on connection, set the JWT secret, etc.
