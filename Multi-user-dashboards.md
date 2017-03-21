@@ -1,4 +1,4 @@
-Problem
+## Problem
 
 As we all know, currently the dashboard nodes provide a global UI for all users/browsers who access it.  I've seen request on this group, and feedback from FRED users where they would like dashboards that present different information for individual users or groups of users.
 
@@ -8,7 +8,7 @@ To support all this, we’d need a log in system and a way to protect the dashbo
 
 Toward addressing this feedback, I’ve started to implement a proof of concept by modifying the dashboard node package.
 
-Proof of concept so far: 
+## Proof of concept so far 
 
 Supports a ‘dashboard token’ containing information about the user: specifically, the username and a list of ‘roles’ which are strings. The idea is that a user management system can generate a signed verifiable token (JWT) in a cookie that contains this information for use by the dashboard.
 
